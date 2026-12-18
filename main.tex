@@ -32,6 +32,14 @@
 \usepackage{needspace}
 \usepackage{url}
 \usepackage{tikz}
+\usepackage{fancyhdr}
+
+\fancypagestyle{conference}{
+  \fancyhf{}
+  \fancyhead[L]{Published as a conference paper at ICLR 2027}
+  \fancyfoot[C]{\thepage}
+  \renewcommand{\headrulewidth}{0.4pt}
+}
 
 \newcommand{\pfdnav}{\textsc{P4D-Nav}}
 \newcommand{\evolvingworldbench}{\textsc{EvoWorld-Bench}}
@@ -86,7 +94,7 @@
 \author[2,\ddagger]{Wenqiao Zhang}
 \author[1,4,\ddagger,\dagger]{Yingjie NIU}
 \author[2]{Hao Zhou}
-\author[1]{Chao Li}
+\author[1,\ddagger]{Chao Li}
 \author[2]{Juncheng Li}
 \author[2]{Siliang Tang}
 \author[2]{Yueting Zhuang}
@@ -117,14 +125,13 @@ Paired experiments show the clearest gains under learnable temporal patterns, wh
 \begin{tabularx}{\linewidth}{@{}c@{\hspace{0.85em}}l@{\quad}>{\raggedright\arraybackslash}X@{}}
     \makebox[1.3em][c]{\blogicon} & \textbf{Website} & \url{https://developer.deeprobotics.cn/research/articles/evolving-nav/index.html} \\[0.45em]
     \makebox[1.3em][c]{\homepageicon} & \textbf{Homepage} & \url{https://zju4embodiedai.github.io/EvolvingNav/} \\[0.45em]
-    \makebox[1.3em][c]{\raisebox{-0.2em}{\includegraphics[height=1.2em]{assets/huggingface-logo.pdf}}} &
-    \textbf{Demo} & \url{https://huggingface.co/spaces/ZJU4EmbodiedAI/EvolvingNav} \\[0.45em]
     \makebox[1.3em][c]{\raisebox{-0.2em}{\includegraphics[height=1.2em]{assets/github-logo.pdf}}} &
     \textbf{Code} & \url{https://github.com/ZJU4EmbodiedAI/EvolvingNav}
 \end{tabularx}
 }
 
 \begin{document}
+\thispagestyle{conference}
 % Institutional logos on the first page.
 \noindent
 \begin{minipage}[c][0.95cm][c]{0.62\textwidth}
